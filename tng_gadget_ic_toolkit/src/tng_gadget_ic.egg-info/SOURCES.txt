@@ -1,0 +1,16 @@
+pyproject.toml
+src/tng_gadget_ic/__init__.py
+src/tng_gadget_ic/builders.py
+src/tng_gadget_ic/diagnostics.py
+src/tng_gadget_ic/extract_tng.py
+src/tng_gadget_ic/geometry.py
+src/tng_gadget_ic/io.py
+src/tng_gadget_ic/particles.py
+src/tng_gadget_ic/plotting.py
+src/tng_gadget_ic/splitting.py
+src/tng_gadget_ic/transform.py
+src/tng_gadget_ic.egg-info/PKG-INFO
+src/tng_gadget_ic.egg-info/SOURCES.txt
+src/tng_gadget_ic.egg-info/dependency_links.txt
+src/tng_gadget_ic.egg-info/requires.txt
+src/tng_gadget_ic.egg-info/top_level.txt

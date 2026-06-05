@@ -1,0 +1,44 @@
+{
+  "units": {
+    "length_unit_to_kpc": 1.0,
+    "velocity_unit_to_kms": 1.0,
+    "mass_unit_to_msun": 10000000000.0,
+    "time_unit_to_gyr": 0.977792221
+  },
+  "config": {
+    "gas_ptype": 0,
+    "center_mode": "fixed",
+    "center_kpc": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "density_peak_center_radius_kpc": 10.0,
+    "apertures_kpc": [
+      10,
+      30,
+      50,
+      100,
+      150,
+      200
+    ],
+    "profile_bins": 50,
+    "profile_rmin_kpc": 0.5,
+    "profile_rmax_kpc": 250.0,
+    "make_maps": true,
+    "make_gif": false,
+    "gif_fps": 5,
+    "map_every": 1,
+    "map_axis": "z",
+    "map_width_kpc": 300.0,
+    "map_npix": 600,
+    "map_vlim_percentiles": [
+      1.0,
+      99.7
+    ],
+    "max_allowed_mass_frac_change": 0.001,
+    "max_allowed_center_drift_kpc": 2.0,
+    "max_allowed_bulk_velocity_drift_kms": 5.0,
+    "max_allowed_abs_median_vr_kms": 10.0
+  }
+}

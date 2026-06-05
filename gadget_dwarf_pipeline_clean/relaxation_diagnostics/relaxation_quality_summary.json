@@ -1,0 +1,19 @@
+{
+  "n_snapshots": 20,
+  "time_start_gyr": 0.0,
+  "time_end_gyr": 0.977792221,
+  "max_center_drift_kpc": 3.95311017678036,
+  "max_bulk_velocity_drift_kms": 6.941283048308583,
+  "max_frac_change_Mtotal": 1.9457903233082912e-16,
+  "max_frac_change_Mstars": 1.1983557167896077e-16,
+  "max_frac_change_Mgas": 1.9253759419310303e-16,
+  "max_frac_change_Mdm": 0.0,
+  "max_frac_change_rhalf_stars": 0.08338687807538102,
+  "max_frac_change_sigma1d_stars": 0.09984727813721668,
+  "max_frac_change_Etotal_approx": 0.9993226646378205,
+  "median_Q_virial_eff": 1.0196291201264924,
+  "median_Q_virial_collisionless": 0.9649173452378641,
+  "warnings": [
+    "centre drifts by >0.2 initial stellar rhalf"
+  ]
+}

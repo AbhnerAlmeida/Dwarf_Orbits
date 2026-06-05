@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tng-gadget-ic"
+version = "0.1.0"
+description = "Tools to extract TNG subhalos and build/diagnose Gadget4 isolated initial conditions."
+requires-python = ">=3.10"
+dependencies = ["numpy", "h5py", "scipy", "matplotlib", "pandas"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

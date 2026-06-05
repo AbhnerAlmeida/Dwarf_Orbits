@@ -1,0 +1,13 @@
+{
+  "N_snapshots": 21,
+  "time_initial_gyr": 0.0,
+  "time_final_gyr": 0.977792221,
+  "Mgas_initial_msun": 0.0,
+  "Mgas_final_msun": 20979490273.020927,
+  "max_abs_mass_frac_change": NaN,
+  "max_center_drift_kpc": 0.0,
+  "max_bulk_velocity_drift_kms": 0.2248219902844351,
+  "max_abs_median_vr_gas_kms": 7.63577473970021,
+  "median_sigma1d_gas_kms": 13.225611120970033,
+  "warnings": []
+}
